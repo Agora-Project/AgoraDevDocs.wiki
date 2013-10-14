@@ -7,7 +7,7 @@ The current proposal for the Agora architecture is as follows.
 * [Client-side libraries](https://github.com/Agora-Project/AgoraDevDocs/wiki/Client-side-libraries): these libraries provide minimal functionality, like login, logout, fetch debate/argument, add/remove argument/attack/votes.
 * [Agora Server](https://github.com/Agora-Project/AgoraDevDocs/wiki/Agora-Server): databases are never directly modified by users - that would be a security nightmare. Instead, users use this interface which serves as access/privilege control. It also handles multi-server debate connections.
 * [Database](https://github.com/Agora-Project/AgoraDevDocs/wiki/Database): this stores users, arguments, attacks and votes. It can also contain meta-information, such as a hierarchical forum/subforum/thread-like meta-information.
-* [Outcome computation)(https://github.com/Agora-Project/AgoraDevDocs/wiki/Outcome-Computation): this is any piece of software that runs periodically and/or whenever there is an update, and it simply calculates the outcome of a debate and stores it in the [database](https://github.com/Agora-Project/AgoraDevDocs/wiki/Database). Current implementations of the algorithm handle 500 arguments in 0.2s.
+* [Outcome computation](https://github.com/Agora-Project/AgoraDevDocs/wiki/Outcome-Computation): this is any piece of software that runs periodically and/or whenever there is an update, and it simply calculates the outcome of a debate and stores it in the [database](https://github.com/Agora-Project/AgoraDevDocs/wiki/Database). Current implementations of the algorithm handle 500 arguments in 0.2s.
 
 ### Pros
 In order of importance:
