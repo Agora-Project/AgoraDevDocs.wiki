@@ -1,0 +1,1 @@
+This page details how client-side and server-side components talk to one another.
