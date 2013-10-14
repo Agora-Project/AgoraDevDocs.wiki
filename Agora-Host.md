@@ -1,1 +1,0 @@
-This page details the software that resides on the server, and that gets queried by the client-side libraries.
