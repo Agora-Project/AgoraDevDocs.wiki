@@ -1,0 +1,1 @@
+This details the server-side interface that clients query for debates.
