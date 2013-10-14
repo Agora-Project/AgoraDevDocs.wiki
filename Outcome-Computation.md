@@ -1,0 +1,1 @@
+This page details the how debate outcomes are computer, using Social Abstract Argumentation.
