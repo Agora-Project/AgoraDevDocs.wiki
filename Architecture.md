@@ -1,0 +1,1 @@
+Here we hope to detail how the different components of the Agora project interact together.
