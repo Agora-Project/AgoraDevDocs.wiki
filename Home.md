@@ -11,3 +11,10 @@ _[Social Abstract Argumentation](http://centria.di.fct.unl.pt/~jleite/papers/ijc
 _[Original collaborative Google Doc](https://docs.google.com/document/d/1CjERoM9jefThEU35WAVT9IALjrYhhYgcAHbBvfgjWbs/edit)_
 
 ## Documentation
+[Architecture](https://github.com/Agora-Project/AgoraDevDocs/wiki/Architecture)
+[Communication Protocol](https://github.com/Agora-Project/AgoraDevDocs/wiki/Communication-Protocol)
+[Agora Server](https://github.com/Agora-Project/AgoraDevDocs/wiki/Agora-Server)
+[Client-side libraries](https://github.com/Agora-Project/AgoraDevDocs/wiki/Client-side-libraries)
+[Database](https://github.com/Agora-Project/AgoraDevDocs/wiki/Database)
+### SAA
+[Outcome Computation](https://github.com/Agora-Project/AgoraDevDocs/wiki/Outcome-Computation)
