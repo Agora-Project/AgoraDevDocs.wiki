@@ -21,5 +21,5 @@ _[Original collaborative Google Doc](https://docs.google.com/document/d/1CjERoM9
 [Client-side libraries](https://github.com/Agora-Project/AgoraDevDocs/wiki/Client-side-libraries)
 
 [Database](https://github.com/Agora-Project/AgoraDevDocs/wiki/Database)
-### SAA
+
 [Outcome Computation](https://github.com/Agora-Project/AgoraDevDocs/wiki/Outcome-Computation)
