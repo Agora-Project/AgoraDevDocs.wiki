@@ -6,8 +6,6 @@ Initially and as a test-bed for this functionality, the project will develop tow
 ### References
 _[Initial discussion topic](http://www.bay12forums.com/smf/index.php?topic=131460.0) on [Bay12 Forums](http://www.bay12forums.com/smf/index.php)_
 
-_[Social Abstract Argumentation](http://centria.di.fct.unl.pt/~jleite/papers/ijcai11.pdf) and [Extending social abstract argumentation with votes on attacks](http://centria.di.fct.unl.pt/~jleite/papers/tafa13.pdf) (PDF)_
-
 _[Original collaborative Google Doc](https://docs.google.com/document/d/1CjERoM9jefThEU35WAVT9IALjrYhhYgcAHbBvfgjWbs/edit)_ Currently being used for proposals for different systems.
 
 ## Documentation
